@@ -48,6 +48,10 @@ Technical aspects
 
 ## Wireframes
 
+![wireframe1](assets/Web 1920 – 1.jpg)
+![wireframe2](assets/Web 1920 – 2.jpg)
+![wireframe3](assets/Web 1920 – 3.jpg)
+![wireframe4](assets/Web 1920 – 4.jpg)
 
 ## Bronnen
 
