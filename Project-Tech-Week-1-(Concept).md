@@ -48,7 +48,7 @@ Technical aspects
 
 ## Wireframes
 
-![wireframe1](https://github.com/norakramer1/blokTech/blob/main/assets/Web%201920%20%E2%80%93%201.jpg
+![wireframe1](https://github.com/norakramer1/blokTech/blob/main/assets/Web%201920%20%E2%80%93%201.jpg)
 ![wireframe2](assets/Web 1920 – 2.jpg)
 ![wireframe3](assets/Web 1920 – 3.jpg)
 ![wireframe4](assets/Web 1920 – 4.jpg)
