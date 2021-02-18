@@ -29,11 +29,11 @@ NextRead is een applicatie die mensen die van dezelfde soort boeken houden aan e
 
 ## Comments met javascript features matchingspagina
 
-https://github.com/norakramer1/blokTech/blob/main/assets/Web%201920%20%E2%80%93%205.png
+![Javascript comments matchingspagina ](https://github.com/norakramer1/blokTech/blob/main/assets/Web%201920%20%E2%80%93%205.png)
 
 ## Comments met javascript features profielpagina
 
-https://github.com/norakramer1/blokTech/blob/main/assets/Web%201920%20%E2%80%93%206.png
+![javascript comments profielpagina](https://github.com/norakramer1/blokTech/blob/main/assets/Web%201920%20%E2%80%93%205.png)
 
 
 
