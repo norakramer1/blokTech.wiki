@@ -1,5 +1,16 @@
 ## Backend
+- Git commands
+- [Templating Engines](https://github.com/norakramer1/blokTech/wiki/Research-naar-templating-engines-pug,-Handlebars-en-EJS)
+
 
 ## Frontend 
+- [Progressive Enhancement](https://github.com/norakramer1/blokTech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+- [Codeplan](https://github.com/norakramer1/blokTech/wiki/Front-end:-Codeplan)
+- [Context](https://github.com/norakramer1/blokTech/wiki/Week-3-Front-end:-Context)
+- [Scope](https://github.com/norakramer1/blokTech/wiki/Week-3-Front-end:-Scope-documentatie)
+
 
 ## Project Tech
+- [Week 1 Concept](https://github.com/norakramer1/blokTech/wiki/Project-Tech-Week-1-(Concept))
+- [Week 3 Dev set up](https://github.com/norakramer1/blokTech/wiki/Project-Tech-week-3-(research-development-setup))
+
