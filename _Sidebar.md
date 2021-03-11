@@ -1,5 +1,5 @@
 ## Backend
-- Git commands
+- [Git commands](https://github.com/norakramer1/blokTech/wiki/Project-Tech-Git)
 - [Templating Engines](https://github.com/norakramer1/blokTech/wiki/Research-naar-templating-engines-pug,-Handlebars-en-EJS)
 
 
