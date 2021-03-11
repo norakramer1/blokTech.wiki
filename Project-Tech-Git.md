@@ -26,5 +26,11 @@ Pusht je code naar github
 Pusht je code naar branch main
 
 
+## Bronnen
+
+- Github. (z.d.). Adding a file to a repository using the command line - GitHub Docs. Github docs. Geraadpleegd op 11 maart 2021, van https://docs.github.com/en/github/managing-files-in-a-repository/adding-a-file-to-a-repository-using-the-command-line
+- Wes Bos. (2016, 4 maart). Mastering Markdown — Series Trailer. Geraadpleegd van https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3
+
+
 
 
