@@ -22,14 +22,14 @@ Hoisting  verplaatst standaard alle declaraties naar boven.
 ## Function hoisting
 Het is bijna hetzelfde als variabelen hoisting, het verplaatst de variablen naar boven in de code bij het compilen. 
 
-let a = 10,
-    b = 20;
+    let a = 10,
+        b = 20;
 
-let result = add(a,b);
-console.log(result);
+    let result = add(a,b);
+    console.log(result);
 
-function add(c, d){
-return c + d;
+    function add(c, d){
+    return c + d;
 In dit voorbeeld hebben we de functie add () aangeroepen voordat we deze definieerden.
 
 Er is vaak geen reden om alles boven de declaraties te hoisten. Dit kost meer ruimte voor de browser omdat deze dan eerst door alle functions heen zou moeten gaan.
