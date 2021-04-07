@@ -8,7 +8,7 @@
 - [Codeplan](https://github.com/norakramer1/blokTech/wiki/Front-end:-Codeplan)
 - [Context](https://github.com/norakramer1/blokTech/wiki/Week-3-Front-end:-Context)
 - [Scope](https://github.com/norakramer1/blokTech/wiki/Week-3-Front-end:-Scope-documentatie)
-- Hoisting
+- [Hoisting](https://github.com/norakramer1/blokTech/wiki/Front-end-Hoisting)
 - [Closures](https://github.com/norakramer1/blokTech/wiki/Front-end-Closures)
 
 
