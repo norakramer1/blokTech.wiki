@@ -9,7 +9,7 @@
 - [Context](https://github.com/norakramer1/blokTech/wiki/Week-3-Front-end:-Context)
 - [Scope](https://github.com/norakramer1/blokTech/wiki/Week-3-Front-end:-Scope-documentatie)
 - Hoisting
-- Closures
+- [Closures](https://github.com/norakramer1/blokTech/wiki/Front-end-Closures)
 
 
 ## Project Tech
