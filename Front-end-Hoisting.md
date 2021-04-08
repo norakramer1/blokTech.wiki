@@ -33,3 +33,9 @@ Het is bijna hetzelfde als variabelen hoisting, het verplaatst de variablen naar
 In dit voorbeeld hebben we de functie add () aangeroepen voordat we deze definieerden.
 
 Er is vaak geen reden om alles boven de declaraties te hoisten. Dit kost meer ruimte voor de browser omdat deze dan eerst door alle functions heen zou moeten gaan.
+
+Bronnen:
+
+Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 19 februari). MDN. https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+
+Dani Krossing. (2018b, juni 4). 18: Hoisting in JavaScript Explained | What is Hoisting in JavaScript | JavaScript Tutorial. YouTube. https://www.youtube.com/watch?v=ppMlvGMT2qE
