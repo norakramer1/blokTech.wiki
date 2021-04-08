@@ -13,12 +13,12 @@
 
 ## Frontend samenvattingen
 
-- Hoofdstuk 4
-- Hoofdstuk 5
-- Hoofdstuk 13
-- Hoofdstuk 14
-- Hoofdstuk 15
-- Hoofdstuk 18
+- [Hoofdstuk 4](https://github.com/norakramer1/blokTech/wiki/Frontend-samenvatting-Eloquent-Javascript-hoofdstuk-4)
+- [Hoofdstuk 5](https://github.com/norakramer1/blokTech/wiki/Frontend-samenvatting-Eloquent-Javascript-hoofdstuk-5)
+- [Hoofdstuk 13](https://github.com/norakramer1/blokTech/wiki/Frontend-samenvatting-Eloquent-Javascript-hoofdstuk-13)
+- [Hoofdstuk 14](https://github.com/norakramer1/blokTech/wiki/Frontend-samenvatting-Eloquent-Javascript-hoofdstuk-14)
+- [Hoofdstuk 15](https://github.com/norakramer1/blokTech/wiki/Frontend-samenvatting-Eloquent-Javascript-hoofdstuk-15)
+- [Hoofdstuk 18](https://github.com/norakramer1/blokTech/wiki/Frontend-samenvatting-Eloquent-Javascript-hoofdstuk-18)
 
 ## Project Tech
 - [Week 1 Concept](https://github.com/norakramer1/blokTech/wiki/Project-Tech-Week-1-(Concept))
