@@ -14,8 +14,11 @@
 ## Frontend samenvattingen
 
 - Hoofdstuk 4
-- Hoofdstuk 4
-- Hoofdstuk 4
+- Hoofdstuk 5
+- Hoofdstuk 13
+- Hoofdstuk 14
+- Hoofdstuk 15
+- Hoofdstuk 18
 
 ## Project Tech
 - [Week 1 Concept](https://github.com/norakramer1/blokTech/wiki/Project-Tech-Week-1-(Concept))
