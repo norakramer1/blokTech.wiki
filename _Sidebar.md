@@ -11,6 +11,11 @@
 - [Hoisting](https://github.com/norakramer1/blokTech/wiki/Front-end-Hoisting)
 - [Closures](https://github.com/norakramer1/blokTech/wiki/Front-end-Closures)
 
+## Frontend samenvattingen
+
+- Hoofdstuk 4
+- Hoofdstuk 4
+- Hoofdstuk 4
 
 ## Project Tech
 - [Week 1 Concept](https://github.com/norakramer1/blokTech/wiki/Project-Tech-Week-1-(Concept))
