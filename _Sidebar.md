@@ -14,5 +14,7 @@
 
 ## Project Tech
 - [Week 1 Concept](https://github.com/norakramer1/blokTech/wiki/Project-Tech-Week-1-(Concept))
+- Week 2 Git Strategy
+- Week 3 Linting
 - [Week 3 Dev set up](https://github.com/norakramer1/blokTech/wiki/Project-Tech-week-3-(research-development-setup))
 
